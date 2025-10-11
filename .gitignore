@@ -1,0 +1,17 @@
+# Ignore compiled Java class files
+*.class
+
+# IDE and OS files - optional extras
+.DS_Store
+*.log
+
+# Build folders
+out/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
