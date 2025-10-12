@@ -25,12 +25,16 @@ public class GearItem {
         return weightGrams;
     }
 
-    public String format() {
-        return name + " (" + weightGrams + " g)";
+    public String category() {
+        return "General";
     }
 
+    public String format() {
+        return "[" + category() + "] " + name + " (" + weightGrams + " g)";
+    }
+
+    @Override
     public String toString() {
         return format();
     }
-
 }
